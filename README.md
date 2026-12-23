@@ -68,27 +68,6 @@ The Rust build starts with its own default settings. It does **not** import sett
 
 The Internet page makes HTTP requests only to the URL configured by the user (default: Microsoft connectivity test endpoint). File-watch scans read metadata for paths explicitly added by the user. App-usage monitoring reads the foreground process executable name and aggregates elapsed time locally; it does not capture window titles, keystrokes, screenshots, or document contents.
 
-## Git identity
-
-Run the included script from the root of the cloned repository to set the requested identity **for that repository only**:
-
-```powershell
-.\scripts\configure-git.ps1
-```
-
-On macOS/Linux shells:
-
-```sh
-sh ./scripts/configure-git.sh
-```
-
-Expected local values:
-
-```text
-user.name  = gabrielhalsya
-user.email = gabrielm1603@gmail.com
-```
-
 This does not change your global Git identity. `.gitconfig.example` is a reference copy of the same values.
 
 ## Limitations and behavior notes
