@@ -1,9 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup>
-    <TargetFramework>net8.0-windows</TargetFramework>
-  </PropertyGroup>
-
-  <ItemGroup>
-    <ProjectReference Include="..\\DesktopApps.Reminders.Core\\DesktopApps.Reminders.Core.csproj" />
-  </ItemGroup>
-</Project>
